@@ -1,16 +1,30 @@
-## Hi there 👋
+```
+┌──(faiz㉿github)-[~]
+└─$ fastfetch
 
-<!--
-**Faiz-Khan-01/Faiz-Khan-01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  faiz@github
+  ───────────────────────────────────────────────────────────────
 
-Here are some ideas to get you started:
+  PROFILE                              LANGUAGES
+  ────────────────────────────         ──────────────────────────
+  Name       : Faiz Khan                Shell
+  Username   : Faiz-Khan-01             Python
+  Role       : Student                  Rust
+  Location   : Delhi, India             C
+  Status     : 0.5% Better Everyday 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  ───────────────────────────────────────────────────────────────
+```
+---
+```
+└─$ cat About.txt
+
+  Hi, I'm Faiz. Currently a student.
+  I want to become a Software Developer.
+  Hope You Have a Good Day :D
+
+└─$ Technologies && Languages
+
+  Languages     : Shell, Python, Rust, C
+  Technologies  : Linux, Git, Github, VS Codium
+```
