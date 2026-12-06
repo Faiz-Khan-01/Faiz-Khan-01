@@ -1,6 +1,6 @@
-```
-┌──(faiz㉿github)-[~]
-└─$ fastfetch
+```python
+ ┌──(faiz㉿github)-[~]
+ └─$ fastfetch
 
   faiz@github
   ───────────────────────────────────────────────────────────────
@@ -15,12 +15,12 @@
 
   ───────────────────────────────────────────────────────────────
 ```
-```
+```bash
 └─$ cat About.txt
 
-  Hi, I'm Faiz. Currently a student.
+"  Hi, I'm Faiz. Currently a student.
   I want to become a Software Developer.
-  Hope You Have a Good Day :D
+  Hope You Have a Good Day :D "
 
 └─$ Technologies && Languages
 
