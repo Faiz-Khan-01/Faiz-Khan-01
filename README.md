@@ -27,3 +27,4 @@
   Languages     : Shell, Python, Rust, C
   Technologies  : Linux, Git, Github, VS Codium
 ```
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/dead.zeng/) [![Steam](https://img.shields.io/badge/Steam-%23000000.svg?logo=steam&logoColor=white)](https://steamcommunity.com/profiles/76561199848000707)
