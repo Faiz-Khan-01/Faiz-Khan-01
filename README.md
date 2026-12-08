@@ -10,7 +10,7 @@
   Name       : Faiz Khan                Shell
   Username   : Faiz-Khan-01             Python
   Role       : Student                  Rust
-  Location   : Delhi, India             C
+  Location   : Delhi, India             
   Status     : 0.5% Better Everyday 
 
   ───────────────────────────────────────────────────────────────
